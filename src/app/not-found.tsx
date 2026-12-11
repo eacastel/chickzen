@@ -1,18 +1,25 @@
 import Link from "next/link";
 export { notFoundMetadata as metadata } from "@/lib/defaultMetadata";
 
-export default async function NotFound() {
-
+export default function NotFound() {
   return (
-<main className="flex flex-col items-center justify-center text-center text-gray-700 px-6 py-20 grow">
-      <h1 className="text-5xl font-serif mb-6">404</h1>
-      <p className="text-xl mb-4">Oops, that page doesn’t exist.</p>
-      <Link
-        href="/"
-        className="text-blue-600 underline hover:text-blue-800 text-lg"
-      >
-        Go back home
-      </Link>
-    </main>
+    <section className="wrap content-page not-found-page" aria-labelledby="not-found-title">
+      <div className="not-found-card">
+        <header className="page-heading">
+          <p className="eyebrow">404 · Page not found</p>
+          <h1 id="not-found-title">This page couldn’t be found.</h1>
+          <p className="editorial-prose">
+            Return home, explore ways to work with Jen, or browse the journal.
+          </p>
+        </header>
+        <nav className="not-found-recovery" aria-label="Page recovery">
+          <Link href="/" className="button">
+            Return home <span className="arrow" aria-hidden="true">↗</span>
+          </Link>
+          <Link href="/services" className="text-link">Explore services</Link>
+          <Link href="/blog" className="text-link">Read the journal</Link>
+        </nav>
+      </div>
+    </section>
   );
 }
