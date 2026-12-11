@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-11T15:29:55.636141+00:00",
+  "sourceCommit": "c415e97",
+  "aliases": [
+    {
+      "alias": "chickzen.com",
+      "projectId": "prj_4dtRYBrYg4BD0313JA1SJZOUu4pr",
+      "deploymentId": "dpl_9W9v7s7JJG64DjfQxjuoc4ge67cN",
+      "deployment": {
+        "id": "dpl_9W9v7s7JJG64DjfQxjuoc4ge67cN",
+        "url": "chickzen-7i5psh454-emilio-castellanos-projects.vercel.app"
+      }
+    },
+    {
+      "alias": "chickzen-preview.vercel.app",
+      "projectId": "prj_4dtRYBrYg4BD0313JA1SJZOUu4pr",
+      "deploymentId": "dpl_J2MNZ1RspCVhtb9H7FrzFPA7pr34",
+      "deployment": {
+        "id": "dpl_J2MNZ1RspCVhtb9H7FrzFPA7pr34",
+        "url": "chickzen-o5gf0kd11-emilio-castellanos-projects.vercel.app"
+      }
+    }
+  ],
+  "illustration": {
+    "url": "https://chickzen.com/brand/chickzen-strategy-notebook.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "bytes": 4414,
+    "sha256": "6fcc9ebbe87a8ce41840b5b96fefb6091798422e367cd1f18f7c615d32eeb4fe",
+    "matchesSource": true
+  },
+  "rollbackProductionDeployment": "dpl_8RLNcCnDnyhZZZKmrSV1SuhwzNHd",
+  "rollbackPreviewDeployment": "dpl_9Usp7vQ9n6X4rxY4VAJ6rjPQGMsc"
+}

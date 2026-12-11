@@ -1,0 +1,49 @@
+Chickzen illustrated 404 — visual follow-up, 11 December 2026
+
+This completes the image requirement on the same branded-404 task. It builds on
+the actual live eff824a release, without a rollback or unrelated source changes.
+Source: c415e97. Branch: codex/chickzen-vercel-migration.
+Production: dpl_9W9v7s7JJG64DjfQxjuoc4ge67cN.
+Preview: dpl_J2MNZ1RspCVhtb9H7FrzFPA7pr34.
+Existing Vercel project remains prj_4dtRYBrYg4BD0313JA1SJZOUu4pr.
+
+Exact live visual
+https://chickzen.com/brand/chickzen-strategy-notebook.svg
+Original site-specific vector illustration: an open strategy notebook with a
+checklist and connected ideas, lightbulb/conversation cards, pencil and cup.
+It represents the planning/discovery work of Jen's consulting practice, using
+Chickzen's slate, blush, lilac and pale-blue palette. No stock/logo substitution.
+The SVG is self-hosted, 4,414 bytes, with no external assets, scripts or tracking.
+A public HTTP200 image/svg+xml read matched the committed file byte for byte;
+SHA256 and deployment identities are in visual-deployment.json.
+
+The image has descriptive alt text and explicit intrinsic dimensions. It sits
+beside the existing 404 copy on desktop and above it on mobile, with fluid sizing.
+The text, Home/Services/Journal recovery links, shared header/footer and cookie
+controls remain. Only the image asset, its placement and scoped CSS changed.
+
+Proof
+https://chickzen.com/this-page-does-not-exist-404-review
+visual-live.json records actual canonical-host HTTP404, branded illustration,
+noindex and no canonical/home redirect. Missing blog and nested paths also404.
+Desktop1440/mobile390+320 checks verify loaded SVG, same-origin source, alt text,
+no overflow, one main/H1, keyboard navigation and minimum44px recovery links.
+Home/Services/Journal remain200; existing eight308 redirects and confirmation/
+checkout noindex behavior remain. The live analytics context is still sanitized
+to /404. All Google collectors and non-GET/HEAD/provider writes were blocked;
+no actual inquiry, email, subscription, payment or analytics event was sent.
+Candidate and preview evidence is separate: visual-candidate.json and
+visual-preview.json. Screenshot filenames share those prefixes and widths.
+The check-visual.mjs verifier normalizes Vercel's deployment query parameter when
+checking the SVG's same-origin URL/path; this was a harness-only correction.
+
+Local lint and both normal cloud builds passed; no local installs/builds.
+Routing, privacy/auth guards, SEO rules, analytics, DNS, settings, dependencies,
+contact/quote proposal and parked portfolio work are unchanged.
+The original release evidence and its separate dependency-advisory observation
+remain in REPORT.txt; this visual task did not assess or alter dependencies.
+
+Rollback to the already verified text-only branded404 if necessary:
+vercel promote chickzen-91v49luw0-emilio-castellanos-projects.vercel.app --scope emilio-castellanos-projects --yes
+vercel alias set chickzen-emdst6z77-emilio-castellanos-projects.vercel.app chickzen-preview.vercel.app --scope emilio-castellanos-projects
+No CMS/config rollback is required. Preserve any newer unrelated work.
