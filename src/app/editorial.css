@@ -1874,16 +1874,26 @@
 
 @layer components {
   .not-found-card {
-    max-width: 960px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: center;
+    gap: 28px;
+    max-width: 1152px;
     padding: clamp(24px, 5vw, 64px);
     background: var(--rose);
     border: 1px solid var(--line);
     border-radius: 2px 64px 2px 2px;
   }
+  .not-found-copy {min-width: 0;}
+  .not-found-illustration {display: block; width: 100%; height: auto;}
   .not-found-card .page-heading {margin-bottom: 30px;}
   .not-found-card h1 {max-width: 14ch;}
   .not-found-card .editorial-prose {max-width: 520px;}
   .not-found-recovery {display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px;}
   .not-found-recovery a {min-height: 44px; display: inline-flex; align-items: center;}
   .not-found-recovery a:focus-visible {outline: 2px solid var(--ink); outline-offset: 4px;}
+  @media (max-width: 900px) {
+    .not-found-card {display: flex; flex-direction: column-reverse; align-items: stretch; gap: 16px;}
+    .not-found-illustration {max-width: 240px; align-self: center;}
+  }
 }

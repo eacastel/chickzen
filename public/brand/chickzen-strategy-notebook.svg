@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="460" viewBox="0 0 600 460" fill="none">
+  <title>A strategy session, ready for the next idea</title>
+  <desc>An open notebook with a checklist and connected ideas, surrounded by a lightbulb card, conversation notes, a pencil and a cup.</desc>
+  <ellipse cx="300" cy="390" rx="240" ry="25" fill="#EDEAF4"/>
+  <path d="M174 139C225 108 258 145 289 140C336 132 343 96 404 106" stroke="#8A9AA2" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 9"/>
+  <g transform="rotate(-10 150 110)">
+    <rect x="82" y="60" width="136" height="112" rx="8" fill="#EDEAF4"/>
+    <rect x="76" y="53" width="136" height="112" rx="8" fill="white" stroke="#465963" stroke-width="2"/>
+    <path d="M128 111C118 99 128 81 143 81C158 81 168 99 158 111L151 121H135L128 111Z" fill="#EDF5F6" stroke="#465963" stroke-width="2"/>
+    <path d="M136 128H150M139 135H147M143 67V61M119 76L114 71M167 76L172 71M111 97H104M175 97H182" stroke="#465963" stroke-width="2" stroke-linecap="round"/>
+    <path d="M139 120V107L133 101M147 120V107L153 101" stroke="#8A9AA2" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(9 441 113)">
+    <rect x="382" y="58" width="137" height="118" rx="8" fill="#EDEAF4"/>
+    <rect x="376" y="51" width="137" height="118" rx="8" fill="#EDF5F6" stroke="#465963" stroke-width="2"/>
+    <path d="M394 77H470V111H429L414 124V111H394V77Z" fill="white" stroke="#465963" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M437 121H490V146H477V155L466 146H437V121Z" fill="#F7EFF3" stroke="#465963" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M407 90H457M407 99H442M448 133H478" stroke="#8A9AA2" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(-5 294 273)">
+    <path d="M121 183Q211 156 294 187Q380 157 468 183V374Q382 347 294 378Q210 347 121 374V183Z" fill="#DDE5E8" stroke="#465963" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M132 171Q212 148 294 179V361Q213 334 132 356V171Z" fill="white" stroke="#465963" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M294 179Q376 148 456 171V356Q375 334 294 361V179Z" fill="white" stroke="#465963" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M155 204Q201 195 261 209" stroke="#465963" stroke-width="3" stroke-linecap="round"/>
+    <path d="M155 215Q194 208 226 214" stroke="#C1CDD2" stroke-width="2" stroke-linecap="round"/>
+    <rect x="155" y="235" width="17" height="17" rx="3" fill="#EDEAF4"/>
+    <rect x="155" y="269" width="17" height="17" rx="3" fill="#EDF5F6"/>
+    <rect x="155" y="303" width="17" height="17" rx="3" fill="#F7EFF3" stroke="#C1CDD2"/>
+    <path d="M158 242L163 247L171 236M158 276L163 281L171 270" stroke="#465963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M185 243H250M185 277H242M185 311H256" stroke="#8A9AA2" stroke-width="2" stroke-linecap="round"/>
+    <path d="M336 222C371 220 374 244 409 249C413 280 369 284 354 308" stroke="#8A9AA2" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
+    <circle cx="336" cy="222" r="16" fill="#F7EFF3" stroke="#465963" stroke-width="2"/>
+    <circle cx="409" cy="249" r="16" fill="#EDEAF4" stroke="#465963" stroke-width="2"/>
+    <circle cx="354" cy="308" r="19" fill="#EDF5F6" stroke="#465963" stroke-width="2"/>
+    <path d="M347 308H361M356 302L362 308L356 314" stroke="#465963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M289 344V386L299 378L309 386V344" fill="#B9B2CC" stroke="#465963" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(498 232) rotate(25)">
+    <path d="M0 10Q0 0 7 0Q14 0 14 10V125H0V10Z" fill="#465963" stroke="#465963" stroke-width="2"/>
+    <path d="M0 125L7 148L14 125Z" fill="#FFF" stroke="#465963" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M4 139L7 148L10 139" fill="#465963"/>
+    <path d="M5 23V116M1 15H13" stroke="#EDF5F6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M84 332C55 320 53 360 82 353" fill="#FFF" stroke="#465963" stroke-width="2"/>
+  <circle cx="102" cy="344" r="36" fill="#EDF5F6" stroke="#465963" stroke-width="2"/>
+  <circle cx="102" cy="344" r="26" fill="#FFF" stroke="#465963" stroke-width="2"/>
+  <circle cx="102" cy="344" r="19" fill="#B9B2CC"/>
+  <path d="M101 299C90 287 112 283 102 272" stroke="#8A9AA2" stroke-width="2" stroke-linecap="round"/>
+</svg>
