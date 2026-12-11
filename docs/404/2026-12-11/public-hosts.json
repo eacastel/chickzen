@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://chickzen-preview.vercel.app/",
+    "status": 200,
+    "location": null,
+    "xRobotsTag": "noindex, nofollow, noarchive"
+  },
+  {
+    "url": "https://www.chickzen.com/this-page-does-not-exist-404-review",
+    "status": 308,
+    "location": "https://chickzen.com/this-page-does-not-exist-404-review",
+    "xRobotsTag": null
+  }
+]

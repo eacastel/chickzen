@@ -1,0 +1,70 @@
+Chickzen branded 404 — 11 December 2026
+
+Delivered on https://chickzen.com and https://chickzen-preview.vercel.app.
+Existing Vercel project confirmed by API: chickzen,
+prj_4dtRYBrYg4BD0313JA1SJZOUu4pr, framework nextjs.
+Application source: eff824a7b46f5ef07b9c6a3adf373da65df06f99.
+Branch: codex/chickzen-vercel-migration.
+Production deployment: dpl_8RLNcCnDnyhZZZKmrSV1SuhwzNHd.
+Preview deployment: dpl_9Usp7vQ9n6X4rxY4VAJ6rjPQGMsc.
+
+Scope
+The native src/app/not-found.tsx now follows Chickzen's existing editorial
+standards: serif heading, slate text/button, blush panel, restrained corner
+accent, English copy and recovery links to Home, Services and Journal.
+The shared logo/header/footer and cookie controls remain. Replaced the nested
+main with a labelled section, leaving the layout's existing single main/skip
+link intact. Recovery links have at least 44px height and visible keyboard focus.
+Only this component and its scoped styles in editorial.css changed.
+
+No routing, canonical redirect, metadata policy, analytics, authentication,
+private guards, DNS, settings, dependencies, contact/quote flow or CMS changes.
+The portfolio goal remains paused. Parked payment/newsletter work is untouched.
+Design reference: docs/redesign/2026-11-08/STRATEGY.txt.
+
+Before
+The same project served dpl_CZLPcDM7ifPjD3D441bHB3wRXrTL. Top-level, blog and
+nested missing URLs already returned 404/noindex/no canonical. Their body used
+generic blue-link styling and a second main landmark. This update preserves
+correct status behavior and improves the native error experience.
+
+Actual live proof
+live.json recorded canonical-host checks at 2026-12-11T15:17:41.626Z.
+https://chickzen.com/this-page-does-not-exist-404-review
+https://chickzen.com/blog/this-article-does-not-exist-404-review
+https://chickzen.com/missing/nested/page-404-review
+All three return HTTP 404, without a redirect, with the branded body, noindex
+metadata and no canonical URL. They do not become a 200 response or homepage.
+
+Desktop 1440px and mobile 390/320px: correct brand palette, English locale,
+one main/one descriptive H1, no horizontal overflow/browser errors, three safe
+recovery links and working keyboard navigation. Home/Services/Journal remain200
+with correct canonicals. Eight existing 308 redirects retain their destinations;
+checkout and confirmation remain noindex. See live-1440.png/live-390.png/
+live-320.png and the reproducible check-404.mjs. Candidate and preview results
+are recorded separately, not represented as public production evidence.
+
+The live 404's consented application event still uses sanitized /404 context,
+not the arbitrary requested path/query. Google scripts were stubbed; collectors
+and all non-GET/HEAD/provider mutations were blocked. No actual Google events,
+inquiries, subscriptions or payments were sent. This is application-dispatch
+proof, not an ingestion or business-conversion claim.
+
+Verification
+Local lint plus existing migration and analytics suites passed. Cloud builds
+passed lint, compilation and TypeScript against the existing pinned lockfile.
+No local installs/builds or worktrees were created. Initial keyboard-focus QA
+used mouse modality; corrected to real Tab/Shift+Tab before asserting
+focus-visible, with no source change. See harness-note.txt.
+
+Separate observation: the unchanged cloud dependency audit reported 10 advisory
+items (8 moderate, 1 high, 1 critical). Package-specific applicability was not
+assessed in this 404 task; no dependency fix or security conclusion is claimed.
+
+Rollback
+Prior production dpl_CZLPcDM7ifPjD3D441bHB3wRXrTL remains available:
+vercel promote chickzen-o1abs20qb-emilio-castellanos-projects.vercel.app --scope emilio-castellanos-projects --yes
+Prior preview dpl_9z5z6B7aPNAAUEred2KLs5G3WWvQ:
+vercel alias set chickzen-33zed1bio-emilio-castellanos-projects.vercel.app chickzen-preview.vercel.app --scope emilio-castellanos-projects
+No CMS/config rollback is needed. A source-only revert of eff824a followed by
+the normal release is also available; preserve newer unrelated work if present.

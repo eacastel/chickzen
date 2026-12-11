@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-11T15:18:03.450847+00:00",
+  "projectId": "prj_4dtRYBrYg4BD0313JA1SJZOUu4pr",
+  "live": {
+    "host": "chickzen.com",
+    "deploymentId": "dpl_8RLNcCnDnyhZZZKmrSV1SuhwzNHd",
+    "deployment": {
+      "id": "dpl_8RLNcCnDnyhZZZKmrSV1SuhwzNHd",
+      "url": "chickzen-91v49luw0-emilio-castellanos-projects.vercel.app"
+    }
+  },
+  "preview": {
+    "deploymentId": "dpl_9Usp7vQ9n6X4rxY4VAJ6rjPQGMsc",
+    "state": "READY",
+    "url": "chickzen-emdst6z77-emilio-castellanos-projects.vercel.app"
+  },
+  "rollbackProductionDeployment": "dpl_CZLPcDM7ifPjD3D441bHB3wRXrTL",
+  "rollbackPreviewDeployment": "dpl_9z5z6B7aPNAAUEred2KLs5G3WWvQ",
+  "sourceCommit": "eff824a"
+}

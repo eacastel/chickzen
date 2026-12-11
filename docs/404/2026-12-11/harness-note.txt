@@ -1,0 +1,1 @@
+Initial candidate run reached correct 404 UI/status but its focus assertion used programmatic focus after a mouse click, which does not establish keyboard focus-visible modality. Updated the harness to navigate Tab/Shift+Tab before checking the outline. No application change was needed for this harness correction.

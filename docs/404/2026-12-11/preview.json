@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-12-11T15:19:20.317Z",
+  "stage": "preview",
+  "origin": "https://chickzen-preview.vercel.app",
+  "sourceCommit": "eff824a",
+  "http": [
+    {
+      "path": "/this-page-does-not-exist-404-review",
+      "status": 404,
+      "redirect": false,
+      "brandedBody": true,
+      "noindex": true,
+      "canonicalAbsent": true
+    },
+    {
+      "path": "/blog/this-article-does-not-exist-404-review",
+      "status": 404,
+      "redirect": false,
+      "brandedBody": true,
+      "noindex": true,
+      "canonicalAbsent": true
+    },
+    {
+      "path": "/missing/nested/page-404-review",
+      "status": 404,
+      "redirect": false,
+      "brandedBody": true,
+      "noindex": true,
+      "canonicalAbsent": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "canonical": true
+    },
+    {
+      "path": "/services",
+      "status": 200,
+      "canonical": true
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "canonical": true
+    },
+    {
+      "path": "/origin-story",
+      "status": 308,
+      "location": "/about"
+    },
+    {
+      "path": "/good-vibes",
+      "status": 308,
+      "location": "/about#recommendations"
+    },
+    {
+      "path": "/lets-begin",
+      "status": 308,
+      "location": "/contact"
+    },
+    {
+      "path": "/shop",
+      "status": 308,
+      "location": "/services"
+    },
+    {
+      "path": "/home",
+      "status": 308,
+      "location": "/"
+    },
+    {
+      "path": "/journal",
+      "status": 308,
+      "location": "/blog"
+    },
+    {
+      "path": "/services/checkout",
+      "status": 308,
+      "location": "/services/lets-begin"
+    },
+    {
+      "path": "/journal/a-case-for-strawberry-lemonade",
+      "status": 308,
+      "location": "/blog/a-case-for-strawberry-lemonade"
+    },
+    {
+      "path": "/services/lets-begin",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/success",
+      "status": 200,
+      "noindex": true
+    }
+  ],
+  "screens": [
+    {
+      "width": 1440,
+      "status": 404,
+      "english": true,
+      "oneMain": true,
+      "oneH1": true,
+      "brandPalette": true,
+      "noOverflow": true,
+      "recoveryLinks": [
+        "/",
+        "/services",
+        "/blog"
+      ],
+      "keyboardNavigation": true
+    },
+    {
+      "width": 390,
+      "status": 404,
+      "english": true,
+      "oneMain": true,
+      "oneH1": true,
+      "brandPalette": true,
+      "noOverflow": true,
+      "recoveryLinks": [
+        "/",
+        "/services",
+        "/blog"
+      ],
+      "keyboardNavigation": true
+    },
+    {
+      "width": 320,
+      "status": 404,
+      "english": true,
+      "oneMain": true,
+      "oneH1": true,
+      "brandPalette": true,
+      "noOverflow": true,
+      "recoveryLinks": [
+        "/",
+        "/services",
+        "/blog"
+      ],
+      "keyboardNavigation": true
+    }
+  ],
+  "analytics404Sanitized": false,
+  "googleScriptsStubbed": true,
+  "stubbedGoogle": 0,
+  "blockedCollectors": 0,
+  "blockedMutations": 0,
+  "realCollectorRequests": 0,
+  "realProviderMutations": 0,
+  "browserErrors": []
+}
